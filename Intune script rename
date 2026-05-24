@@ -1,0 +1,3 @@
+# Rename device using serial number
+$serial = (Get-WmiObject Win32_BIOS).SerialNumber
+Rename-Computer -NewName "PC-$serial" -Force
